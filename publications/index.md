@@ -16,7 +16,7 @@ lang: en
     <div class="pub-stage-actions">
       <div class="pub-stage-facts">
         <span>Years on page</span>
-        <strong>2026-2015</strong>
+        <strong>2027-2015</strong>
       </div>
       <a class="paper-link" href="https://scholar.google.com/citations?hl=en&user=HgOAYUAAAAAJ" target="_blank">Google Scholar</a>
     </div>
@@ -24,6 +24,47 @@ lang: en
 </section>
 
 <div class="rail-index publication-index fade-in">
+  <details class="pub-year" open>
+    <summary class="pub-year-summary">
+      <div class="rail-head">
+        <span class="rail-dot"></span>
+        <div>
+          <h2>2027</h2>
+          <p class="rail-tally">2 papers</p>
+        </div>
+      </div>
+      <span class="pub-year-toggle">
+        <span class="pub-year-toggle-open">Collapse</span>
+        <span class="pub-year-toggle-closed">Expand</span>
+      </span>
+    </summary>
+    <div class="rail-body">
+      <article class="paper-item">
+        <div class="paper-thumb">
+          <img src="{{ site.url }}/images/publications/2027_ward.png" alt="Preview figure from WARD">
+        </div>
+        <div class="paper-body">
+          <h3 class="paper-title">WARD: Watching Actions via Latent-Space Reachability for Runtime Backdoor Defense in VLA Models</h3>
+          <p class="paper-authors">S. Pan, R. Wei, F. Niu, Z. Wu, Y. Tian, F. Liu, T. Yin, Z. Liu, H. Huang, Q. Liao, and <span class="pub-self">Y. Gao</span></p>
+          <p class="paper-venue"><em>International Conference on Learning Representations (ICLR)</em>, 2027</p>
+          <p class="paper-note">A runtime defense that checks candidate action effects against trusted task information and physical constraints before actuation.</p>
+        </div>
+      </article>
+
+      <article class="paper-item">
+        <div class="paper-thumb">
+          <img src="{{ site.url }}/images/publications/2027_socialballoon.png" alt="Preview figure from Social Balloon Robot">
+        </div>
+        <div class="paper-body">
+          <h3 class="paper-title">Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces</h3>
+          <p class="paper-authors">C. Wang, Y. Yu, H. Wu, X. Chen, T. Xia, C. Liang, and <span class="pub-self">Y. Gao</span></p>
+          <p class="paper-venue"><em>ACM CHI Conference on Human Factors in Computing Systems (CHI)</em>, 2027</p>
+          <p class="paper-note">An in-the-wild field study of a social balloon robot across four public venues, examining how people approach, interpret, and engage with soft mid-air social robots.</p>
+        </div>
+      </article>
+    </div>
+  </details>
+
   <details class="pub-year" open>
     <summary class="pub-year-summary">
       <div class="rail-head">

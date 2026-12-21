@@ -13,7 +13,7 @@ lang: zh
         <span class="rail-dot"></span>
         <div>
           <h2>2026</h2>
-          <p class="rail-tally">9 则动态</p>
+          <p class="rail-tally">11 则动态</p>
         </div>
       </div>
       <span class="pub-year-toggle">
@@ -22,6 +22,28 @@ lang: zh
       </span>
     </summary>
     <div class="rail-body text-ledger">
+      <article class="text-entry">
+        <div class="text-body">
+          <div class="text-meta">
+            <span class="text-date">2026 年 12 月</span>
+            <span class="text-kicker">论文</span>
+          </div>
+          <h3 class="text-title">CHI 2027 论文录用：Social Balloon Robot</h3>
+          <p class="text-summary">论文 &ldquo;Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces&rdquo; 被 ACM CHI 2027 录用。该论文在四类公共场所对社会气球机器人开展实地研究，考察人们如何接近、理解并与柔性的空中社交机器人互动。</p>
+        </div>
+      </article>
+
+      <article class="text-entry">
+        <div class="text-body">
+          <div class="text-meta">
+            <span class="text-date">2026 年 12 月</span>
+            <span class="text-kicker">论文</span>
+          </div>
+          <h3 class="text-title">ICLR 2027 论文录用：WARD</h3>
+          <p class="text-summary">论文 &ldquo;WARD: Watching Actions via Latent-Space Reachability for Runtime Backdoor Defense in VLA Models&rdquo; 被 International Conference on Learning Representations (ICLR) 2027 录用。该论文提出在动作执行前依据可信任务信息与物理约束检查候选动作后果的运行时防御方法，为视觉-语言-动作模型抵御后门攻击。</p>
+        </div>
+      </article>
+
       <article class="text-entry">
         <div class="text-body">
           <div class="text-meta">

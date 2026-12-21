@@ -16,7 +16,7 @@ lang: zh
     <div class="pub-stage-actions">
       <div class="pub-stage-facts">
         <span>收录年份</span>
-        <strong>2026-2015</strong>
+        <strong>2027-2015</strong>
       </div>
       <a class="paper-link" href="https://scholar.google.com/citations?hl=en&user=HgOAYUAAAAAJ" target="_blank">Google Scholar</a>
     </div>
@@ -24,6 +24,47 @@ lang: zh
 </section>
 
 <div class="rail-index publication-index fade-in">
+  <details class="pub-year" open>
+    <summary class="pub-year-summary">
+      <div class="rail-head">
+        <span class="rail-dot"></span>
+        <div>
+          <h2>2027</h2>
+          <p class="rail-tally">2 篇论文</p>
+        </div>
+      </div>
+      <span class="pub-year-toggle">
+        <span class="pub-year-toggle-open">收起</span>
+        <span class="pub-year-toggle-closed">展开</span>
+      </span>
+    </summary>
+    <div class="rail-body">
+      <article class="paper-item">
+        <div class="paper-thumb">
+          <img src="{{ site.url }}/images/publications/2027_ward.png" alt="WARD 论文预览图">
+        </div>
+        <div class="paper-body">
+          <h3 class="paper-title">WARD: Watching Actions via Latent-Space Reachability for Runtime Backdoor Defense in VLA Models</h3>
+          <p class="paper-authors">S. Pan, R. Wei, F. Niu, Z. Wu, Y. Tian, F. Liu, T. Yin, Z. Liu, H. Huang, Q. Liao, and <span class="pub-self">Y. Gao</span></p>
+          <p class="paper-venue"><em>International Conference on Learning Representations (ICLR)</em>, 2027</p>
+          <p class="paper-note">在动作执行前，依据可信任务信息与物理约束检查候选动作后果，为视觉-语言-动作模型提供运行时后门防御。</p>
+        </div>
+      </article>
+
+      <article class="paper-item">
+        <div class="paper-thumb">
+          <img src="{{ site.url }}/images/publications/2027_socialballoon.png" alt="Social Balloon Robot 论文预览图">
+        </div>
+        <div class="paper-body">
+          <h3 class="paper-title">Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces</h3>
+          <p class="paper-authors">C. Wang, Y. Yu, H. Wu, X. Chen, T. Xia, C. Liang, and <span class="pub-self">Y. Gao</span></p>
+          <p class="paper-venue"><em>ACM CHI Conference on Human Factors in Computing Systems (CHI)</em>, 2027</p>
+          <p class="paper-note">在四类公共场所开展的社会气球机器人实地研究，考察人们如何接近、理解并与柔性的空中社交机器人互动。</p>
+        </div>
+      </article>
+    </div>
+  </details>
+
   <details class="pub-year" open>
     <summary class="pub-year-summary">
       <div class="rail-head">

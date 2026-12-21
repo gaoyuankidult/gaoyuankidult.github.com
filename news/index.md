@@ -12,7 +12,7 @@ layout: page
         <span class="rail-dot"></span>
         <div>
           <h2>2026</h2>
-          <p class="rail-tally">9 entries</p>
+          <p class="rail-tally">11 entries</p>
         </div>
       </div>
       <span class="pub-year-toggle">
@@ -21,6 +21,28 @@ layout: page
       </span>
     </summary>
     <div class="rail-body text-ledger">
+      <article class="text-entry">
+        <div class="text-body">
+          <div class="text-meta">
+            <span class="text-date">December 2026</span>
+            <span class="text-kicker">Paper</span>
+          </div>
+          <h3 class="text-title">CHI 2027 paper accepted: Social Balloon Robot</h3>
+          <p class="text-summary">&ldquo;Encountering the Social Balloon Robot: Navigating Soft Mid-Air Embodiment and Social Norms in Public Spaces&rdquo; accepted to ACM CHI 2027. The paper reports an in-the-wild field study of a social balloon robot across four public venues, examining how people approach, interpret, and engage with soft mid-air social robots.</p>
+        </div>
+      </article>
+
+      <article class="text-entry">
+        <div class="text-body">
+          <div class="text-meta">
+            <span class="text-date">December 2026</span>
+            <span class="text-kicker">Paper</span>
+          </div>
+          <h3 class="text-title">ICLR 2027 paper accepted: WARD</h3>
+          <p class="text-summary">&ldquo;WARD: Watching Actions via Latent-Space Reachability for Runtime Backdoor Defense in VLA Models&rdquo; accepted to International Conference on Learning Representations (ICLR) 2027. The paper proposes a runtime defense that checks candidate action effects against trusted task information and physical constraints before actuation.</p>
+        </div>
+      </article>
+
       <article class="text-entry">
         <div class="text-body">
           <div class="text-meta">
